@@ -282,6 +282,16 @@ table.compare{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1
 .step > span:not(.step-no){display:block;font-size:14.5px;color:#48607C;line-height:1.62;margin-top:2px}
 .nw{white-space:nowrap}
 
+/* photo figures */
+.photo{background:#fff;border:1px solid #E2E6EC;border-radius:22px;box-shadow:var(--shadow);padding:12px;margin:16px 0 0}
+.photo img{display:block;width:100%;height:auto;border-radius:14px;background:#EEF1F5}
+.photo.in-card{background:#F7F8FA;border:1px solid var(--line);border-radius:16px;box-shadow:none;padding:10px;margin-top:18px}
+.photo.in-card img{border-radius:10px}
+@media(min-width:900px){
+  .photo{padding:14px}
+  .photo.in-card{padding:12px}
+}
+
 /* faq */
 .faq-list{margin-top:14px;display:grid;gap:10px}
 details.faq{border:1px solid var(--line);border-radius:14px;background:#FCFCFB;overflow:hidden}
@@ -403,6 +413,10 @@ details.faq[open]{background:#fff;border-color:#CBD6E4}
     <a href="#faq">FAQ</a>
     <a href="#consult">상담 신청</a>
   </nav>
+
+  <figure class="photo">
+    <img src="images/zenorox-set-marble.webp" alt="대리석 테이블 위에 놓인 제노록스 본품 세트와 손목시계, 꽃 — 제노록스 제품 구성 모습" width="1200" height="800" loading="eager" fetchpriority="high">
+  </figure>
 
   <!-- 01 -->
   <section class="card" id="price" aria-labelledby="h-price">
@@ -528,6 +542,10 @@ details.faq[open]{background:#fff;border-color:#CBD6E4}
     </div>
     <p class="ing-note">※ 본사 안내에 따르면 소엽추출분말은 대한민국 특허청 특허를 받은 원료로 소개됩니다. 원료명·함량은 제품 표시사항을 기준으로 확인해 주세요.</p>
 
+    <figure class="photo in-card">
+      <img src="images/zenorox-box-garden.webp" alt="정원이 보이는 거실 대리석 테이블 위에 개봉한 제노록스 박스 세트와 가죽 시계" width="1100" height="820" loading="eager">
+    </figure>
+
     <h3>섭취 전 체크리스트</h3>
     <ol class="check-list">
       <li class="check-item">
@@ -555,6 +573,10 @@ details.faq[open]{background:#fff;border-color:#CBD6E4}
         <div><h4>신청 채널 확인</h4><p>추가 증정과 제휴카드 특별할인은 본 화면(상담 채널)에서만 안내되는 조건입니다. 상담 신청 후 안내받은 조건으로 진행하세요.</p></div>
       </li>
     </ol>
+
+    <figure class="photo in-card">
+      <img src="images/zenorox-blister-river.webp" alt="한강이 보이는 창가에서 손에 든 제노록스 정제 블리스터 포와 개봉한 제품 박스" width="768" height="1024" loading="eager">
+    </figure>
   </section>
 
   <!-- 04 -->
@@ -624,6 +646,10 @@ details.faq[open]{background:#fff;border-color:#CBD6E4}
     </div>
 
     <div class="callout"><b>상담 전에 미리 적어 두면 좋은 것</b><span>연락 가능한 시간대, 결제를 고려 중인 카드사, 궁금한 성분·섭취 방법, 현재 섭취 중인 건강기능식품 여부를 메모해 두면 상담이 짧고 정확해집니다.</span></div>
+
+    <figure class="photo in-card">
+      <img src="images/zenorox-desk-suit.webp" alt="서재 나무 책상 위 제노록스 제품 세트와 수트를 입은 손, 손목시계" width="1100" height="821" loading="eager">
+    </figure>
   </section>
 
   <!-- 06 -->
@@ -698,6 +724,10 @@ details.faq[open]{background:#fff;border-color:#CBD6E4}
       </details>
     </div>
   </section>
+
+  <figure class="photo">
+    <img src="images/zenorox-night-window.webp" alt="야경이 보이는 창가 어두운 대리석 테이블 위에 놓인 제노록스 본품 세트" width="1100" height="821" loading="eager">
+  </figure>
 
   <!-- CTA -->
   <section class="cta-card" id="consult" aria-labelledby="h-cta">
