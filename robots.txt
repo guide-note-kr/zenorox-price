@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guide-note-kr.github.io/zenorox-price/sitemap.xml
